@@ -46,4 +46,4 @@ git config --global user.email "你的GitHub密码"
 1. Python 安装时未勾选环境变量选项，导致终端无法识别 python 命令，需手动添加安装目录到系统 PATH
 2. Git 全局身份配置与 GitHub 账号不一致，会导致提交记录头像与账号不匹配，需重新执行 config 命令修正
 3. 远程仓库初始化时勾选了 README 等文件，首次推送会出现分支冲突，需删除远程文件或执行 pull 合并
-4. PyCharm 默认创建虚拟环境解释器，与系统全局换混淆，需手动切换到目标 Python 3.10.x 解释器
+4. PyCharm 默认创建虚拟环境解释器，与系统全局环境混淆，需手动切换到目标 Python 3.10.x 解释器
