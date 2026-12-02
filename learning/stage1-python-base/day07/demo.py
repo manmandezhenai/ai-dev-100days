@@ -107,7 +107,7 @@ def make_prefix(prefix):
 info_prefix = make_prefix("INFO")
 error_prefix = make_prefix("ERROR")
 print(info_prefix("系统启动成功"))
-print(info_prefix("连接超时"))
+print(error_prefix("连接超时"))
 
 
 # ====================== 综合练习区 ======================
